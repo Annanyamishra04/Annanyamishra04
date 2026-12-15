@@ -191,9 +191,9 @@ const annanya = {
 <!--START_ACTIVITY-->
 | Repository | Latest commit | Date |
 | --- | --- | --- |
+| [Drivea](https://github.com/Annanyamishra04/Drivea) | Add project overview and setup instructions to README | 2026-12-14 |
 | [lingo](https://github.com/Annanyamishra04/lingo) | Update README.md | 2026-12-13 |
 | [Builder-AI](https://github.com/Annanyamishra04/Builder-AI) | Update README.md | 2026-12-12 |
-| [Drivea](https://github.com/Annanyamishra04/Drivea) | Merge pull request #14 from Annanyamishra04/development | 2026-11-26 |
 | [hrone-attendance-api](https://github.com/Annanyamishra04/hrone-attendance-api) | Refine defect descriptions and test results in REVIEW.md | 2026-10-14 |
 | [Thumblify](https://github.com/Annanyamishra04/Thumblify) | Add README for Thumblify project | 2026-10-05 |
 <!--END_ACTIVITY-->
