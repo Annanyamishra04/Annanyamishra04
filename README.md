@@ -191,7 +191,7 @@ const annanya = {
 <!--START_ACTIVITY-->
 | Repository | Latest commit | Date |
 | --- | --- | --- |
-| [twiggy-genie](https://github.com/Annanyamishra04/twiggy-genie) | add author section | 2026-12-27 |
+| [twiggy-genie](https://github.com/Annanyamishra04/twiggy-genie) | docs: add project architecture documentation | 2026-12-27 |
 | [Drivea](https://github.com/Annanyamishra04/Drivea) | Add project overview and setup instructions to README | 2026-12-14 |
 | [lingo](https://github.com/Annanyamishra04/lingo) | Update README.md | 2026-12-13 |
 | [Builder-AI](https://github.com/Annanyamishra04/Builder-AI) | Update README.md | 2026-12-12 |
